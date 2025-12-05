@@ -1,0 +1,11 @@
+{
+  "name": "health-fitness-app",
+  "version": "1.0.0",
+  "description": "Health and Fitness Companion App",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "",
+  "license": "ISC"
+}
